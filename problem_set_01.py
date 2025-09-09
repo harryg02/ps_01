@@ -129,8 +129,8 @@ expected. I would recommend!
 total_chars = len(review)
 print(f"\n7.1 total characters: {total_chars}")
 
-sentence_count = None
-# print(f"\n7.2 sentence count: {sentence_count}")
+sentence_count = review.count(".") + review.count("!")
+print(f"\n7.2 sentence count: {sentence_count}")
 
 
 # END PROBLEM SET
