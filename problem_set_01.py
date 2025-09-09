@@ -84,7 +84,7 @@ print(f"each person pays: {each_pay}")
 # PROBLEM 05
 print("\nPROBLEM 05")
 
-print(f"Someone said {updated_comment} on Yelp for the restaurant {jerk_pit_all_upper}.")
+print(f"Someone said '{updated_comment}' on Yelp for the restaurant {jerk_pit_all_upper}.")
 
 
 # PROBLEM 06
